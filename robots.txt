@@ -1,0 +1,6 @@
+# Robots.txt for Domaine de Bellevue
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.domaine-de-bellevue.ch/sitemap.xml

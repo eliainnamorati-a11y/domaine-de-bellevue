@@ -555,7 +555,7 @@ body.menu-open .lang-btn.is-active {
   text-align: center;
 }
 
-h2.sub-title {
+h2.sub-title, span.sub-title, .sub-title {
   font-family: var(--font-ridley);
   font-size: 13.5px;
   color: var(--color-gold) !important;
@@ -567,7 +567,7 @@ h2.sub-title {
   font-weight: 500;
 }
 
-h1.main-title {
+h1.main-title, h2.main-title, .main-title {
   font-family: var(--font-serif);
   font-size: 32px;
   color: var(--color-gold) !important;
@@ -2204,7 +2204,7 @@ h2.advisor-eyebrow,
     width: 145px;
   }
   
-  h1.main-title {
+  h1.main-title, h2.main-title, .main-title {
     font-size: 26px;
   }
   
@@ -2571,13 +2571,13 @@ html, body {
     padding: 42px 0;
   }
 
-  h1.main-title {
+  h1.main-title, h2.main-title, .main-title {
     font-size: 22px !important;
     line-height: 1.25 !important;
     margin-bottom: 12px !important;
   }
 
-  h2.sub-title {
+  h2.sub-title, span.sub-title, .sub-title {
     font-size: 10px !important;
     letter-spacing: 1.8px !important;
     margin-bottom: 8px !important;
